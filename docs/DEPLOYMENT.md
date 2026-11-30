@@ -3,7 +3,8 @@
 ## Free hosted topology
 
 - Frontend: Vercel Hobby, root directory `frontend`
-- API: Render free web service using `backend/Dockerfile`
+- API: Render free web service using the repository-root `Dockerfile` (or set
+  the Render root directory to `backend` to use `backend/Dockerfile`)
 - Database: Neon or Supabase free PostgreSQL with the `vector` extension
 - Redis: local Redis for development; an available free Redis-compatible provider for demos
 - Storage: MinIO locally; deploy MinIO only where persistent disk is available
